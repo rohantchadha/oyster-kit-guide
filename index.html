@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oyster Kit, Step by Step</title>
+<meta name="description" content="A picture-by-picture guide to filling and growing a two-bag white oyster mushroom straw kit at home: soak, heat, drain, layer, tie, wait for white, mist and harvest.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a wordless assembly manual. Pictures carry it; words only label numbers.
+   IDEA: the instruction sheet that should have come in the box, drawn for two bags.
+   PICTURE: one big line-drawn frame per step, the layering frame animates once.
+   COLOUR and TYPE: straw gold band, ink line art on white frames, oyster-pink tie, green yes, red no. Archivo 900 numbers, Public Sans text.
+   LAYOUT: one column on a phone, two at desktop; time bands (Tonight, Tomorrow...) split the steps. */
+:root{color-scheme:light dark;--bg:light-dark(#f3f1ec,#1b1712);--ink:#1f1a14;--page:light-dark(#1f1a14,#f1ece2);--muted:light-dark(#5d554b,#b8ad9d);--straw:#e8b33a;--acc:#d23c77;--ok:#1e7b48;--bad:#c43a2b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--page);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num,.chip{font-family:Archivo,system-ui,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,14px)}
+.hero{background:var(--straw);color:var(--ink);padding:30px 0 22px}
+.hero h1{font-size:clamp(34px,7vw,56px);font-weight:900;line-height:1;margin:0;text-wrap:balance;letter-spacing:-.01em}
+.hero p{margin:10px 0 0;font-size:17px;max-width:46ch}
+.phases{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.phases a{color:var(--ink);text-decoration:none;font:700 15px Archivo,sans-serif;border:2.5px solid var(--ink);border-radius:30px;padding:8px 14px;min-height:44px;display:inline-flex;align-items:center;background:#fff6}
+.phases a:hover{background:#fff}
+.need{padding:22px 0 6px}
+.need h2,.band h2,.trouble h2{font-size:clamp(24px,4.5vw,32px);font-weight:900;margin:0 0 12px;line-height:1.1}
+.kit{display:flex;flex-wrap:wrap;gap:8px}
+.kit label{display:flex;align-items:center;gap:8px;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:10px;padding:8px 12px;min-height:44px;font-weight:600;cursor:pointer}
+.kit input{width:20px;height:20px;accent-color:var(--ok)}
+.kit label:has(input:checked){background:#dff1e6}
+.kit .must{background:#fff3c4}
+.band{padding:26px 0 4px}
+.band .when{font:600 15px "Public Sans",sans-serif;color:var(--muted);margin:-6px 0 14px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media(min-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.frame{background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.fhead{display:flex;gap:12px;align-items:center;padding:12px 14px 0}
+.num{flex:none;width:52px;height:52px;border-radius:50%;background:var(--straw);border:3px solid var(--ink);display:grid;place-items:center;font-size:26px;font-weight:900}
+.fhead h3{margin:0;font-size:22px;font-weight:800;line-height:1.1}
+.fig svg{display:block;width:100%;height:auto}
+.fig text{font:600 13px "Public Sans",sans-serif;fill:var(--ink)}
+.fig text.b{font:800 15px Archivo,sans-serif}
+.fig text.w{fill:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 14px}
+.chip{font-weight:800;font-size:19px;border:2.5px solid var(--ink);border-radius:8px;padding:4px 10px;background:var(--straw);white-space:nowrap}
+.chip.no{background:#fff}
+.say{margin:10px 14px 14px;font-size:16px;max-width:52ch}
+.yn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:3px solid var(--ink);margin-top:auto}
+.yn div{padding:10px 14px;font-weight:600;font-size:15px;display:flex;gap:8px;align-items:flex-start}
+.yn div+div{border-left:3px solid var(--ink)}
+.yn b{flex:none;width:26px;height:26px;border-radius:50%;color:#fff;display:grid;place-items:center;font:900 15px Archivo,sans-serif}
+.yn .y b{background:var(--ok)}.yn .n b{background:var(--bad)}
+.trouble{padding:30px 0 8px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.tile{background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:118px minmax(0,1fr);align-items:center}
+.tile .fig{padding:6px 0 6px 6px}
+.tile p{margin:0;padding:10px 12px 10px 8px;font-size:15px}.tile p b{display:block;font:800 17px Archivo,sans-serif}
+.foot{padding:26px 0 40px;color:var(--muted);font-size:14px}
+.foot a{color:inherit}
+.note{background:#fff3c4;color:var(--ink);border:2.5px solid var(--ink);border-radius:12px;padding:12px 14px;margin:18px 0 0;font-size:15px}
+a:focus-visible,input:focus-visible,label:focus-within{outline:3px solid var(--acc);outline-offset:2px}
+.ly{transform-box:fill-box;transform-origin:center}
+.anim .ly{opacity:0}
+.anim.play .ly{animation:drop .45s cubic-bezier(.2,.8,.3,1) both;animation-delay:calc(var(--i)*.32s)}
+@keyframes drop{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.anim .ly{opacity:1}.anim.play .ly{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<pattern id="pStraw" width="12" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)"><rect width="12" height="9" fill="#ecc969"/><path d="M0 2.5h12M0 6.5h12" stroke="#b9861b" stroke-width="1.3"/></pattern>
+<pattern id="pWet" width="12" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)"><rect width="12" height="9" fill="#c9a24a"/><path d="M0 2.5h12M0 6.5h12" stroke="#8e6a1a" stroke-width="1.3"/></pattern>
+<pattern id="pSpawn" width="8" height="7" patternUnits="userSpaceOnUse"><rect width="8" height="7" fill="#fbf7ef"/><ellipse cx="2.2" cy="3.4" rx="1.8" ry="1.3" fill="#9a7442"/><ellipse cx="6" cy="1.6" rx="1.4" ry="1" fill="#9a7442"/></pattern>
+<pattern id="pMyc" width="14" height="12" patternUnits="userSpaceOnUse"><rect width="14" height="12" fill="#fbf8f1"/><path d="M0 6q3.5-4 7 0t7 0M3 0q2 3 0 6" stroke="#e4dccb" stroke-width="1" fill="none"/></pattern>
+<path id="capOk" d="M0 0C-10 -6 -42 -10 -44 -28C-45 -42 -20 -48 0 -46C20 -48 45 -42 44 -28C42 -10 10 -6 0 0Z"/>
+<path id="rimOk" d="M-44 -28C-45 -42 -20 -48 0 -46C20 -48 45 -42 44 -28"/>
+<path id="capOver" d="M0 0C-10 -4 -46 -6 -48 -26Q-42 -34 -36 -30Q-30 -46 -18 -40Q-8 -54 2 -42Q12 -54 22 -40Q32 -48 38 -32Q46 -36 48 -24C46 -6 10 -4 0 0Z"/>
+</defs>
+</svg>
+
+<header class="hero"><div class="wrap">
+<h1>Your oyster kit, in pictures</h1>
+<p>Two bags of straw and spawn. Soak tonight, fill tomorrow, first mushrooms in about 3 to 5 weeks.</p>
+<nav class="phases" aria-label="Stages">
+<a href="#tonight">Tonight</a><a href="#tomorrow">Tomorrow morning</a><a href="#dark">Weeks 1 to 3</a><a href="#fruit">When it's white</a><a href="#harvest">Harvest</a><a href="#trouble">Problems</a>
+</nav>
+</div></header>
+
+<main class="wrap">
+<section class="need">
+<h2>Get these before tomorrow morning</h2>
+<div class="kit" id="kit"></div>
+</section>
+<div id="bands"></div>
+<section class="trouble" id="trouble">
+<h2>If you see this</h2>
+<div class="tgrid" id="tgrid"></div>
+</section>
+<p class="note"><b>Your kit's own numbers aren't in here yet.</b> The straw weight, spawn weight, oyster strain and the supplement powder come from the leaflet in the box. Until those are added, these steps follow the published methods below, and the supplement stays out.</p>
+<footer class="foot">
+Methods from <a href="https://dmrsolan.res.in/FAQ_S_Oyster1.pdf">ICAR Directorate of Mushroom Research</a> (heat 75–80°C for 20 min, 75–80% humidity, light 6–8 h, storage, yield),
+<a href="https://ask.ifas.ufl.edu/publication/SS662.pdf">University of Florida IFAS</a> (overnight soak, 1 h drain, cuts in two rings, 2–4 more flushes),
+<a href="https://agritech.tnau.ac.in/farm_enterprises/Farm%20enterprises_%20Mushroom_Bed%20preparation.html">TNAU</a> (spawn at the edges, 22–25°C in the dark)
+and the S V Mushrooms grower interview on <a href="https://www.youtube.com/watch?v=AQuaFOQhSX0">AgroTill</a> (squeeze test, gaps between flushes).
+</footer>
+</main>
+
+<script>
+{
+const INK="#1f1a14",ACC="#d23c77",OK="#1e7b48",BAD="#c43a2b",WATER="#9ed3ea",STEEL="#c9ced3",SKIN="#e2b48c",BOX="#c8935a";
+let uid=0;
+const svg=(label,body,w=320,h=210)=>`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}">${body}</svg>`;
+const T=(x,y,t,cls="",a="")=>`<text x="${x}" y="${y}" class="${cls}" ${a}>${t}</text>`;
+const yes=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="15" fill="${OK}"/><path d="M-7 0l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+const no=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="15" fill="${BAD}"/><path d="M-6 -6l12 12M6 -6l-12 12" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></g>`;
+const clock=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="22" fill="#fff" stroke="${INK}" stroke-width="2.5"/><path d="M0 -13V0l9 6" stroke="${INK}" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>`;
+const drop=(x,y,s=1)=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 -9C3 -4 6 0 6 4a6 6 0 0 1-12 0C-6 0-3-4 0-9Z" fill="#4fa3c7" stroke="${INK}" stroke-width="1.2"/>`;
+const arrow=(x1,y1,x2,y2)=>{const a=Math.atan2(y2-y1,x2-x1),h=9;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2} ${y2}L${(x2-h*Math.cos(a-.5)).toFixed(1)} ${(y2-h*Math.sin(a-.5)).toFixed(1)}M${x2} ${y2}L${(x2-h*Math.cos(a+.5)).toFixed(1)} ${(y2-h*Math.sin(a+.5)).toFixed(1)}" stroke="${INK}" stroke-width="2.5" fill="none" stroke-linecap="round"/>`};
+const lead=(x1,y,x2)=>`<path d="M${x1} ${y}H${x2}" stroke="${INK}" stroke-width="1.5"/><circle cx="${x1}" cy="${y}" r="3" fill="${INK}"/>`;
+function bag(x,y,s,inner,extra=""){const id="c"+(++uid);return `<g transform="translate(${x} ${y}) scale(${s})"><defs><clipPath id="${id}"><rect x="0" y="28" width="100" height="150" rx="16"/></clipPath></defs><g clip-path="url(#${id})">${inner}</g><rect x="0" y="28" width="100" height="150" rx="16" fill="none" stroke="${INK}" stroke-width="2.5" vector-effect="non-scaling-stroke"/><path d="M26 30Q50 -2 74 30" fill="#ffffff88" stroke="${INK}" stroke-width="2.5" vector-effect="non-scaling-stroke"/><rect x="40" y="4" width="20" height="9" rx="3" fill="${ACC}"/>${extra}</g>`}
+const straw=`<rect x="0" y="28" width="100" height="150" fill="url(#pStraw)"/>`;
+const specks=[...Array(26)].map((_,i)=>`<ellipse cx="${(9+((i*37)%84)).toFixed(0)}" cy="${(40+((i*53)%130)).toFixed(0)}" rx="2.4" ry="1.7" fill="#fbf7ef" stroke="#9a7442" stroke-width=".8"/>`).join("");
+function white(k){if(k>=1)return `<rect x="0" y="28" width="100" height="150" fill="url(#pMyc)"/>`;const P=[[25,55],[72,70],[40,95],[80,112],[20,130],[60,140],[35,165],[85,165],[50,45]];return straw+(k>0?P.map(([a,b])=>`<circle cx="${a}" cy="${b}" r="${(6+30*k).toFixed(1)}" fill="url(#pMyc)"/>`).join(""):"")}
+function layers(){let y=178,o="";for(let i=0;i<9;i++){const h=i%2?7:24;y-=h;o+=`<rect class="ly" style="--i:${i}" x="0" y="${y}" width="100" height="${h}" fill="url(#${i%2?"pSpawn":"pStraw"})"/>`}return o}
+const rings=[52,160].map(y=>[14,32,50,68,86].map(x=>`<rect x="${x-4}" y="${y}" width="8" height="2.6" rx="1" fill="${INK}"/>`).join("")).join("");
+const crosses=[[30,70],[70,95],[30,125],[70,150]].map(([x,y])=>`<path d="M${x-9} ${y-9}l18 18M${x+9} ${y-9}l-18 18" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`).join("");
+function cluster(x,y,s,kind){const over=kind==="over",fill=over?"#ecdcb8":"#f2ece1";return `<g transform="translate(${x} ${y}) scale(${s})">`+[[-26,-2,-38,.78],[26,-2,38,.78],[0,-10,0,1]].map(([dx,dy,r,sc])=>`<g transform="translate(${dx} ${dy}) rotate(${r}) scale(${sc})"><use href="#${over?"capOver":"capOk"}" fill="${fill}" stroke="#6e655a" stroke-width="2"/>${over?"":`<use href="#rimOk" fill="none" stroke="#8c8174" stroke-width="5" stroke-linecap="round"/>`}<path d="M0 -4L-20 -34M0 -4L-7 -40M0 -4L7 -40M0 -4L20 -34" stroke="#d6ccbb" stroke-width="1.5"/></g>`).join("")+`<rect x="-7" y="-4" width="14" height="13" rx="4" fill="#ede5d6" stroke="#6e655a" stroke-width="2"/></g>`}
+function fist(x,y,drip){let s="";for(let i=0;i<6;i++)s+=`<path d="M${10+i*10} 8L${4+i*11} -16" stroke="#b9861b" stroke-width="3" stroke-linecap="round"/><path d="M${12+i*9} 60L${8+i*10} 80" stroke="#b9861b" stroke-width="3" stroke-linecap="round"/>`;return `<g transform="translate(${x} ${y})">${s}<rect x="0" y="0" width="72" height="64" rx="22" fill="${SKIN}" stroke="${INK}" stroke-width="2.5"/>${[18,36,54].map(a=>`<path d="M${a} 6v22" stroke="${INK}" stroke-width="2" stroke-linecap="round"/>`).join("")}<path d="M6 38Q36 30 66 42" stroke="${INK}" stroke-width="2" fill="none"/>${drip?drop(22,96)+drop(40,112)+drop(54,94)+drop(32,134,.8):""}</g>`}
+const heap=x=>`<path d="M${x-17} 86Q${x} 50 ${x+17} 86Z" fill="url(#pSpawn)" stroke="${INK}" stroke-width="2"/>`;
+const pin=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#f2ece1" stroke="#6e655a" stroke-width="1.5"/>`;
+
+const NEED=[["Kitchen thermometer, reads to 100°C",1],["Bucket",0],["Big steel pot",0],["Kitchen scale",0],["Sieve or a clean cotton sheet",0],["Face mask",0],["New blade",0],["String or rubber bands",0],["Cardboard box",0],["Marker",0],["Clear plastic sheet and a towel (for week 3)",0]];
+
+const BANDS=[
+{id:"tonight",h:"Tonight",when:"About 15 minutes before bed",steps:[
+{t:"Check the kit",chips:["Weigh both","Spawn in the fridge"],say:"Weigh the straw and the spawn and write both down. Good spawn is grain covered in white threads and smells of mushroom.",
+y:"White threads, mushroom smell",n:"Green, black or pink spots, or a sour smell: stop",
+svg:svg("A kitchen scale with straw on it, and a packet of white spawn",`<rect x="24" y="150" width="128" height="42" rx="8" fill="#dcd7cf" stroke="${INK}" stroke-width="2.5"/><rect x="56" y="160" width="64" height="22" rx="3" fill="#2e3a2f"/>${T(88,176,"___ g","b",'text-anchor="middle" style="fill:#9ef0b0"')}<ellipse cx="88" cy="148" rx="62" ry="8" fill="#eee" stroke="${INK}" stroke-width="2.5"/><path d="M38 146Q88 66 138 146Z" fill="url(#pStraw)" stroke="${INK}" stroke-width="2.5"/><rect x="190" y="34" width="96" height="136" rx="10" fill="url(#pSpawn)" stroke="${INK}" stroke-width="2.5"/><rect x="190" y="34" width="96" height="16" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.5"/><path d="M198 42h80" stroke="${INK}" stroke-dasharray="4 4"/>${yes(286,40)}${T(238,192,"spawn","b",'text-anchor="middle"')}${T(88,206,"straw","b",'text-anchor="middle"')}`)},
+{t:"Soak the straw",chips:["8–12 hours","Weighted down"],say:"Push all the straw under tap water in a clean bucket and put something heavy on top so it stays under all night.",
+svg:svg("A bucket of water with straw pushed under by a brick",`<path d="M70 66Q160 -6 250 66" fill="none" stroke="${INK}" stroke-width="2.5"/><path d="M70 66H250L232 194H88Z" fill="#6d9cc4" stroke="${INK}" stroke-width="2.5"/><path d="M78 84H242L229 186H91Z" fill="${WATER}"/><path d="M86 100H234L226 180H94Z" fill="url(#pWet)"/><path d="M80 90q12-6 24 0t24 0 24 0 24 0 24 0 24 0 24 0" stroke="#fff" stroke-width="2" fill="none"/><rect x="118" y="70" width="84" height="28" rx="4" fill="#a3573a" stroke="${INK}" stroke-width="2.5"/><path d="M118 84h84M146 70v14M174 84v14" stroke="#7d3f27" stroke-width="2"/><circle cx="282" cy="40" r="18" fill="#f4d35e"/><circle cx="292" cy="33" r="16" fill="#fff"/>`)}
+]},
+{id:"tomorrow",h:"Tomorrow morning",when:"Heat, drain and fill on the same day",steps:[
+{t:"Heat it",chips:["75–80°C","20 minutes"],say:"Drain the straw and hold it in a pot of water at 75 to 80°C for 20 minutes. Keep the flame low: small bubbles, never a rolling boil. No chemicals.",
+svg:svg("A steel pot of straw on a low flame with a thermometer reading 78 degrees and a 20 minute timer",`${[110,160,210].map(x=>`<path d="M${x} 198q-12-14 0-30q12 16 0 30z" fill="#f26b1d"/>`).join("")}<rect x="70" y="196" width="180" height="8" rx="3" fill="${INK}"/>${[100,130,160,190,220].map((x,i)=>`<path d="M${x} 80L${x+(i%2?8:-6)} 58" stroke="#b9861b" stroke-width="3" stroke-linecap="round"/>`).join("")}<rect x="64" y="86" width="192" height="104" rx="12" fill="${STEEL}" stroke="${INK}" stroke-width="2.5"/><rect x="56" y="78" width="208" height="12" rx="6" fill="#b2b8be" stroke="${INK}" stroke-width="2.5"/><rect x="34" y="100" width="26" height="11" rx="5" fill="#b2b8be" stroke="${INK}" stroke-width="2.5"/><rect x="260" y="100" width="26" height="11" rx="5" fill="#b2b8be" stroke="${INK}" stroke-width="2.5"/><path d="M228 52L210 150" stroke="${INK}" stroke-width="3" stroke-linecap="round"/><circle cx="236" cy="34" r="24" fill="#fff" stroke="${INK}" stroke-width="2.5"/>${T(236,40,"78°","b",'text-anchor="middle"')}${clock(44,40)}`)},
+{t:"Drain and cool",chips:["About 1 hour","Room temperature"],say:"Spread the straw on a clean sieve or sheet until it's no warmer than the room.",
+svg:svg("Straw cooling on a sieve with water dripping out",`<path d="M70 98Q160 26 250 98Z" fill="url(#pWet)" stroke="${INK}" stroke-width="2.5"/><path d="M60 98A100 56 0 0 0 260 98Z" fill="#d5d9dd" stroke="${INK}" stroke-width="2.5"/>${[...Array(18)].map((_,i)=>`<circle cx="${92+(i%6)*27}" cy="${112+Math.floor(i/6)*12}" r="2.2" fill="${INK}" opacity=".5"/>`).join("")}<rect x="258" y="92" width="52" height="11" rx="5" fill="#d5d9dd" stroke="${INK}" stroke-width="2.5"/>${drop(130,170)+drop(160,182)+drop(192,168)}<rect x="80" y="192" width="160" height="10" rx="4" fill="#9db3c2" stroke="${INK}" stroke-width="2"/>${clock(40,40)}${T(40,82,"1 h","b",'text-anchor="middle"')}`)},
+{t:"Squeeze test",chips:["No drops"],say:"Squeeze a fistful as hard as you can. Your hand should feel wet with no drops falling. If it drips, drain it longer.",
+y:"Hand just wet: ready",n:"Dripping: drain longer",
+svg:svg("Two fists squeezing straw: one dry, one dripping",`${fist(40,52,false)}${yes(128,44)}<path d="M160 20V200" stroke="${INK}" stroke-width="2" stroke-dasharray="5 6"/>${fist(204,52,true)}${no(292,44)}`)},
+{t:"Split the spawn",chips:["8 heaps","4 per bag"],say:"Wash your hands, wipe the table and put a mask on. Break the spawn into loose grains and make 8 equal heaps.",
+svg:svg("Eight heaps of spawn, four for each bag",`<g transform="translate(0 -40)">${[30,66,102,138].map(heap).join("")}${[182,218,254,290].map(heap).join("")}</g>${T(84,72,"Bag A","b",'text-anchor="middle"')}${T(236,72,"Bag B","b",'text-anchor="middle"')}${arrow(84,80,84,92)}${arrow(236,80,236,92)}${bag(53,90,.62,straw)}${bag(205,90,.62,straw)}`)},
+{t:"Layer it",anim:1,chips:["5 straw","4 spawn"],say:"Straw a hand thick, pressed down. Then one heap of spawn, mostly near the plastic. Repeat four times and finish with straw on top.",
+svg:svg("A bag filling up with five straw layers and four thin spawn layers",`${bag(40,6,1.05,layers())}${lead(150,55,168)}${T(174,60,"Straw on top")}${lead(150,104,168)}${T(174,100,"Thin spawn,")}${T(174,117,"near the plastic")}${lead(150,152,168)}${T(174,150,"Straw, a hand")}${T(174,167,"thick, pressed")}`)},
+{t:"Press, tie, cut",chips:["10–15 cuts","½ cm each","2 rings"],say:"Press it firm like a pillow, squeeze the air out and tie it tight. Make small cuts in a ring near the top and a ring near the bottom, then write the date on the bag.",
+svg:svg("A tied bag with small cuts in two rings, a date tag and a blade",`${bag(34,10,1,straw+specks,rings+`<rect x="20" y="96" width="60" height="26" rx="4" fill="#fff" stroke="${INK}" stroke-width="2"/><text x="50" y="114" class="b" text-anchor="middle">10 Dec</text>`)}${lead(136,63,156)}${T(162,60,"Ring of cuts")}${T(162,77,"near the top")}${lead(136,171,156)}${T(162,168,"Ring of cuts")}${T(162,185,"near the bottom")}<rect x="196" y="112" width="74" height="16" rx="6" fill="#f2c14e" stroke="${INK}" stroke-width="2.5"/><path d="M270 112L304 120L270 128Z" fill="#d9dee3" stroke="${INK}" stroke-width="2.5"/>`)}
+]},
+{id:"dark",h:"Weeks 1 to 3",when:"Dark, warm and left alone",steps:[
+{t:"Dark and warm",chips:["22–25°C","Dark","Don't open"],say:"Stand both bags in a cardboard box, off the floor, in the warmest room you have. Check the temperature every day.",
+svg:svg("Two bags in an open cardboard box raised on blocks in a dark room, with a thermometer at 22 to 25 degrees",`<rect width="320" height="210" fill="#2b2620"/><path d="M28 30a16 16 0 1 0 14 22a12 12 0 1 1-14-22z" fill="#f4d35e"/><rect x="70" y="190" width="40" height="16" fill="#8c8c8c" stroke="${INK}" stroke-width="2"/><rect x="200" y="190" width="40" height="16" fill="#8c8c8c" stroke="${INK}" stroke-width="2"/>${bag(84,26,.56,white(.15))}${bag(168,26,.56,white(.15))}<path d="M48 104L22 80H96L120 104Z" fill="#b07c47" stroke="${INK}" stroke-width="2.5"/><path d="M262 104L288 80H214L190 104Z" fill="#b07c47" stroke="${INK}" stroke-width="2.5"/><rect x="48" y="104" width="214" height="86" fill="${BOX}" stroke="${INK}" stroke-width="2.5"/><rect x="290" y="96" width="14" height="60" rx="7" fill="#fff" stroke="#fff" stroke-width="2"/><rect x="294" y="116" width="6" height="40" fill="${BAD}"/><circle cx="297" cy="164" r="11" fill="${BAD}" stroke="#fff" stroke-width="2"/>${T(312,84,"22–25°C","b w",'text-anchor="end"')}`)},
+{t:"Wait for white",chips:["2–3 weeks","Longer if cold"],say:"White threads spread out from the spawn. Look through the plastic every 2 to 3 days. Go to the next step when the whole bag is white and firm, not by the date.",
+svg:svg("Four bags turning from brown straw to fully white over about three weeks",`${[0,.35,.7,1].map((k,i)=>bag(14+i*78,10,.6,white(k))).join("")}${["Day 0","1 week","2 weeks","All white"].map((l,i)=>T(44+i*78,136,l,"",'text-anchor="middle"')).join("")}${yes(276,170)}${T(246,176,"Next step","b",'text-anchor="end"')}`)}
+]},
+{id:"fruit",h:"When it's white",when:"Turn on the light and the humidity",steps:[
+{t:"Open it up",chips:["4–6 crosses","About 3 cm","Light 6–8 h"],say:"Turn 4 to 6 of the small cuts into crosses about 3 cm wide. Move the bags near a window: bright, but never in direct sun.",
+svg:svg("A fully white bag with cross cuts, next to a window giving indirect light",`<rect x="12" y="20" width="92" height="116" fill="#cfe8f5" stroke="${INK}" stroke-width="2.5"/><path d="M58 20v116M12 78h92" stroke="${INK}" stroke-width="2.5"/><path d="M104 30L184 60V170L104 130Z" fill="#fff3c4" opacity=".8"/>${bag(184,10,1,white(1),crosses)}${T(14,166,"Bright window,","b")}${T(14,184,"not direct sun","b")}`)},
+{t:"Tent and mist",chips:["2–3 sprays a day","Air 2–3 times a day","12–20°C"],say:"Cover the bags with clear plastic over a wet towel. Spray the inside of the tent and the air around the bags, never straight onto them. Lift the cover a few times a day for fresh air.",
+svg:svg("Two white bags under a clear plastic tent on a wet towel, with a spray bottle misting the tent",`<rect x="54" y="176" width="214" height="16" rx="4" fill="#7bb0d6" stroke="${INK}" stroke-width="2"/><path d="M70 184h180" stroke="#fff" stroke-width="2" stroke-dasharray="10 6"/>${bag(100,70,.6,white(1),crosses)}${bag(166,70,.6,white(1),crosses)}<path d="M60 184C60 -6 262 -6 262 184" fill="#bfe3f244" stroke="#3f8fbf" stroke-width="2.5"/><path d="M286 116h24v56a6 6 0 0 1-6 6h-12a6 6 0 0 1-6-6z" fill="#4fa3c7" stroke="${INK}" stroke-width="2.5"/><path d="M288 116v-14h14l6 14" fill="#fff" stroke="${INK}" stroke-width="2.5"/><path d="M288 104h-10" stroke="${INK}" stroke-width="3"/>${[[268,96],[262,108],[258,90],[252,100],[270,84]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2.5" fill="#4fa3c7"/>`).join("")}<path d="M8 24q10-8 20 0t20 0M8 40q10-8 20 0t20 0" stroke="${INK}" stroke-width="2.5" fill="none" stroke-linecap="round"/>${T(6,66,"Fresh air","b")}`)}
+]},
+{id:"harvest",h:"Harvest",when:"First mushrooms about a week after opening",steps:[
+{t:"Pick at the right moment",chips:["Pins in 3–7 days","Twist off the cluster","Mask on"],say:"Tiny pins appear at the crosses and grow fast. Pick when the caps flatten out but their edges still curl down. Twist the whole cluster off at its base.",
+y:"Edges curl down: pick now",n:"Edges wavy, turning up: too late",
+svg:svg("Pins at a cut, a cluster ready to pick, and an overgrown cluster",`<rect x="10" y="26" width="84" height="140" rx="12" fill="url(#pMyc)" stroke="${INK}" stroke-width="2.5"/><path d="M42 84l20 20M62 84l-20 20" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>${pin(46,92,4)+pin(56,90,3.5)+pin(52,99,4.5)+pin(60,100,3)+pin(44,102,3)}${T(52,190,"Pins","b",'text-anchor="middle"')}${cluster(160,132,.8,"ok")}${yes(160,40)}${T(160,190,"Pick now","b",'text-anchor="middle"')}${cluster(268,132,.8,"over")}${no(268,40)}${T(268,190,"Too late","b",'text-anchor="middle"')}`)},
+{t:"Store them",chips:["1–2 h on a cloth","Bag with holes","Fridge, 2–3 days"],say:"Let them breathe on a cloth, then keep them in the fridge in a polythene bag with a few holes. Eat within 2 to 3 days, and always cook them.",
+svg:svg("Mushrooms on a cloth, then in a bag with holes, then in the fridge",`<rect x="8" y="128" width="92" height="54" rx="4" fill="#fff" stroke="${INK}" stroke-width="2"/><path d="M8 146h92M8 164h92M38 128v54M70 128v54" stroke="#e3d5c0" stroke-width="2"/>${cluster(54,150,.5,"ok")}${arrow(106,150,124,150)}<rect x="128" y="96" width="74" height="92" rx="12" fill="#e8f1f6" stroke="${INK}" stroke-width="2.5"/>${[[146,112],[176,108],[160,128],[186,134],[144,150]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3" fill="#fff" stroke="${INK}" stroke-width="1.5"/>`).join("")}${cluster(165,176,.48,"ok")}${arrow(206,150,222,150)}<rect x="226" y="20" width="86" height="180" rx="10" fill="#eef1f3" stroke="${INK}" stroke-width="2.5"/><path d="M226 84h86M300 40v28M300 100v40" stroke="${INK}" stroke-width="2.5" stroke-linecap="round"/>${T(266,58,"2–3","b",'text-anchor="middle"')}${T(266,76,"days","",'text-anchor="middle"')}<rect x="240" y="150" width="46" height="40" rx="8" fill="#e8f1f6" stroke="${INK}" stroke-width="2"/>${T(54,202,"1–2 h","b",'text-anchor="middle"')}`)},
+{t:"Again, and again",chips:["2–4 more flushes","7–12 days apart"],say:"Clean off the stubs and keep misting. Each bag gives several more flushes, each one smaller than the last.",
+svg:svg("A calendar marking 7 to 12 days, and three clusters getting smaller",`<rect x="16" y="34" width="112" height="128" rx="10" fill="#fff" stroke="${INK}" stroke-width="2.5"/><rect x="16" y="34" width="112" height="28" rx="10" fill="${ACC}" stroke="${INK}" stroke-width="2.5"/>${[...Array(12)].map((_,i)=>`<rect x="${28+(i%4)*24}" y="${74+Math.floor(i/4)*26}" width="16" height="16" rx="3" fill="${i<7?"#fff3c4":"#fff"}" stroke="${INK}" stroke-width="1.5"/>`).join("")}${T(72,188,"7–12 days","b",'text-anchor="middle"')}${cluster(178,124,.62,"ok")}${cluster(245,124,.48,"ok")}${cluster(293,124,.34,"ok")}${T(236,188,"Each flush smaller","b",'text-anchor="middle"')}`)}
+]}
+];
+
+const TR=[
+{b:"Green, black, pink or orange patches",d:"Mould. Don't open it indoors. Seal it in a bin bag, throw it out and keep it away from the other bag.",s:svg("A bag with green, black and pink mould patches",`${bag(30,2,.66,straw+`<circle cx="30" cy="70" r="16" fill="#3f9a4a"/><circle cx="70" cy="110" r="12" fill="#2b2b2b"/><circle cx="40" cy="145" r="11" fill="#e07aa6"/><circle cx="76" cy="60" r="8" fill="#3f9a4a"/>`)}${no(140,60)}`,180,124)},
+{b:"Slime or a sour smell",d:"Too wet, or bacteria. Throw the bag out, and drain the straw longer next time.",s:svg("A wet, slimy bag with a bad smell",`${bag(30,2,.66,`<rect x="0" y="28" width="100" height="150" fill="url(#pWet)"/><path d="M0 150q20 14 40 0t40 0 40 0V178H0z" fill="#8a7a3a" opacity=".7"/>`)}<path d="M120 30q8-8 0-16M134 34q8-8 0-16M148 30q8-8 0-16" stroke="${INK}" stroke-width="2.5" fill="none" stroke-linecap="round"/>${no(140,80)}`,180,124)},
+{b:"No white threads after a week",d:"Too cold, or weak spawn. Move the box somewhere warmer. If nothing grows in another week, contact the seller.",s:svg("A brown bag next to a cold thermometer and an arrow to a warmer spot",`${bag(20,2,.66,straw)}<rect x="104" y="28" width="12" height="54" rx="6" fill="#fff" stroke="${INK}" stroke-width="2"/><rect x="107" y="64" width="6" height="18" fill="#4fa3c7"/><circle cx="110" cy="88" r="9" fill="#4fa3c7" stroke="${INK}" stroke-width="2"/>${arrow(126,60,168,60)}`,180,124)},
+{b:"Long stems, tiny caps",d:"Not enough fresh air. Lift the tent more often.",s:svg("A mushroom with a long stem and tiny cap, and fresh air lines",`<path d="M70 118V50" stroke="#6e655a" stroke-width="9" stroke-linecap="round"/><path d="M70 118V50" stroke="#ede5d6" stroke-width="5" stroke-linecap="round"/><ellipse cx="70" cy="44" rx="16" ry="8" fill="#f2ece1" stroke="#6e655a" stroke-width="2"/><path d="M110 40q10-8 20 0t20 0M110 60q10-8 20 0t20 0M110 80q10-8 20 0t20 0" stroke="${INK}" stroke-width="2.5" fill="none" stroke-linecap="round"/>`,180,124)},
+{b:"Dry, cracked caps",d:"The air is too dry. Mist the tent and the air more often, not the mushrooms.",s:svg("A cracked dry cap and a spray bottle",`<g transform="translate(70 96)"><use href="#capOk" fill="#efe2c4" stroke="#6e655a" stroke-width="2"/><path d="M-20 -30l8 10-6 8M10 -38l-4 12 8 6M26 -24l-10 6" stroke="#6e655a" stroke-width="2" fill="none"/></g><path d="M138 50h22v50a6 6 0 0 1-6 6h-10a6 6 0 0 1-6-6z" fill="#4fa3c7" stroke="${INK}" stroke-width="2.5"/><path d="M140 50v-12h12l6 12" fill="#fff" stroke="${INK}" stroke-width="2.5"/>${[[126,40],[120,52],[116,34]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2.5" fill="#4fa3c7"/>`).join("")}`,180,124)},
+{b:"Pins inside the bag, not at a cut",d:"It's ready to fruit. Cut a cross right where they are.",s:svg("Pins growing inside the plastic, with a new cross cut",`${bag(30,2,.66,white(1),`<path d="M40 100l20 20M60 100l-20 20" stroke="${BAD}" stroke-width="3.5" stroke-linecap="round"/>`)}${pin(60,72,3)+pin(66,75,3.5)+pin(61,79,2.5)}`,180,124)}
+];
+
+const KEY="oyster-kit-need-v1";let got={};try{got=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+document.getElementById("kit").innerHTML=NEED.map(([n,m],i)=>`<label class="${m?"must":""}"><input type="checkbox" data-i="${i}" ${got[i]?"checked":""}>${n}</label>`).join("");
+document.getElementById("kit").addEventListener("change",e=>{const i=e.target.dataset.i;if(i==null)return;got[i]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(got))}catch(err){}});
+
+let n=0;
+document.getElementById("bands").innerHTML=BANDS.map(b=>`<section class="band" id="${b.id}"><h2>${b.h}</h2><p class="when">${b.when}</p><div class="grid">${b.steps.map(s=>{n++;return `<article class="frame${s.anim?" layering":""}"><div class="fhead"><div class="num">${n}</div><h3>${s.t}</h3></div><div class="fig">${s.svg}</div><div class="chips">${s.chips.map(c=>`<span class="chip">${c}</span>`).join("")}</div><p class="say">${s.say}</p>${s.y?`<div class="yn"><div class="y"><b>✓</b>${s.y}</div><div class="n"><b>✕</b>${s.n}</div></div>`:""}</article>`}).join("")}</div></section>`).join("");
+document.getElementById("tgrid").innerHTML=TR.map(t=>`<div class="tile"><div class="fig">${t.s}</div><p><b>${t.b}</b>${t.d}</p></div>`).join("");
+
+const lay=document.querySelector(".layering");
+if(lay&&"IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+  lay.classList.add("anim");
+  const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){lay.classList.add("play");io.disconnect()}},{threshold:.45});
+  io.observe(lay);
+}
+}
+</script>
+</body>
+</html>
